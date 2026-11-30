@@ -58,7 +58,7 @@ export async function fetchMarketData(state, commodity, location) {
       });
 
       // Stop once we have 10 distinct markets
-      if (transformedData.length === 10) break;
+      // if (transformedData.length === 10) break;
     }
 
     // console.log(location);

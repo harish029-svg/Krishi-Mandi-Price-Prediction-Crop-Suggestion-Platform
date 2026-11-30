@@ -1,4 +1,5 @@
 export default function MarketList({ items }) {
+  console.log("INSIDE MARKET LIST ", items);
   return (
     <aside className="h-[400px] flex flex-col">
       <h2 className="mb-4 text-xl font-bold text-gray-900">Markets Near You</h2>
